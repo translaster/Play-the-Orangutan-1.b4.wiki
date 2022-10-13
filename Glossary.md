@@ -42,6 +42,8 @@ Ranks - горизонтали
 
 resign - сдаваться
 
+resigned before - сдаваться
+
 sacrifice - жертва
 
 skewer - сквозное нападение (линейный удар)
