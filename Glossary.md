@@ -22,6 +22,8 @@ Files - вертикали
 
 fork - вилка
 
+light-squared - белопольный
+
 lines - позиции (партии)
 
 middlegame - миттельшпиль
