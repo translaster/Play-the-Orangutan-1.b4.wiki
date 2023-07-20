@@ -59,3 +59,5 @@ square - поле
 tactics - тактические приемы
 
 time pressure (zeitnot) - цейтнот
+
+transposes - переносит (хотя так и не ясно точно)
